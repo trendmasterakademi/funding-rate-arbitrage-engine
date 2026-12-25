@@ -1,0 +1,32 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.rdp
+
+# Dependencies & Build Outputs
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+dist/
+dist-ssr/
+build/
+target/
+artifacts/
+cache/
+typechain-types/
+out/
+
+# Compiled Binaries & Logs
+*.ex5
+*.ex4
+*.log
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
